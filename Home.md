@@ -33,6 +33,7 @@ Frameworks
 Toegankelijkheid:
 Focus state
 
+![image](https://github.com/Ryank2004/we-love-web-notes/assets/25478764/90047515-8a3a-41d3-bf9b-7b4e90beb71b)
 
 Gebruik aria-label voor bijvoorbeeld icons. 
 Hiermee help je de screenreader.
