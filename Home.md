@@ -11,4 +11,27 @@ Erg interessant!
 
 **Eerste semester** <br>
 
-![IMG_0071](https://github.com/Ryank2004/we-love-web-notes/assets/25478764/9d2ba2ff-1c69-4b99-a3e1-792be403d71b)
+![IMG_0071](https://github.com/Ryank2004/we-love-web-notes/assets/25478764/9d2ba2ff-1c69-4b99-a3e1-792be403d71b)<br>
+
+**Tweede semester**
+
+We love web 15/12
+
+Cssbattle.dev
+100daysCSS.com
+
+We love web 19/1
+
+Bakken & baek
+Land of ride
+React > nextJS + Typescript
+Frameworks
+
+Toegankelijkheid:
+Focus state
+
+
+Gebruik aria-label voor bijvoorbeeld icons. 
+Hiermee help je de screenreader.
+Prefers reduced motion
+Zelf screenreader gebruiken
