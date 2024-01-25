@@ -9,18 +9,21 @@ Erg interessant!
 
 
 
-**Eerste semester** <br>
+## **Eerste semester** <br>
 
 ![IMG_0071](https://github.com/Ryank2004/we-love-web-notes/assets/25478764/9d2ba2ff-1c69-4b99-a3e1-792be403d71b)<br>
 
-**Tweede semester**
+## **Tweede semester**
 
-We love web 15/12
+**We love web 15/12**
+
+Animeren met CSS
 
 Cssbattle.dev
+
 100daysCSS.com
 
-We love web 19/1
+**We love web 19/1**
 
 Bakken & baek
 Land of ride
